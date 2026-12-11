@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gasoline Burger | Cardápio de hambúrgueres artesanais</title>
+<meta name="description" content="Cardápio digital da Gasoline Burger: hambúrgueres artesanais de 180g, porções, bebidas e sobremesas. Viaje sem sair do lugar, abasteça-se de sabor!">
+<meta name="theme-color" content="#0f0d0c">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Gasoline Burger | Cardápio"><meta property="og:description" content="Hambúrgueres artesanais com o ronco dos clássicos americanos. Veja o cardápio completo.">
+<meta property="og:image" content="assets/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f0d0c'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial' font-weight='900' font-style='italic' font-size='36' text-anchor='middle' fill='%23f0b429'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/p-logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,600;1,700;1,800&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f0d0c;--s1:#171514;--s2:#1e1b19;--line:#2a2623;--ink:#f5efe6;--mut:#a99f94;--gold:#f0b429;--cop:#c8925a;--red:#c8362c;--cond:"Barlow Condensed",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--cond);font-style:italic;font-weight:800;line-height:1.02;margin:0;text-transform:uppercase;letter-spacing:.01em}
+img{display:block;max-width:100%;height:auto}[hidden]{display:none!important}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.up{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.up.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.up{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;overflow:hidden;isolation:isolate;background:radial-gradient(70% 55% at 50% 42%,#3a1d0c66,transparent 70%),radial-gradient(120% 60% at 50% 110%,#5a1e0688,transparent 60%)}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:120px;background:linear-gradient(transparent,var(--bg));z-index:-1}
+#embers{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hg{display:grid;gap:8px;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;padding:56px 0 64px}
+@media(min-width:880px){.hg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);text-align:left;justify-items:start;gap:40px}.hg .eng-wrap{order:2;justify-self:center}}
+.eng{position:relative;width:min(76vw,400px);aspect-ratio:1000/1358;margin-top:30px;cursor:pointer;-webkit-tap-highlight-color:transparent;outline:none}
+.eng:focus-visible{outline:2px dashed var(--gold);outline-offset:10px;border-radius:12px}
+.eng canvas{position:absolute;left:-45%;top:-40%;width:190%;height:160%;z-index:3;pointer-events:none}
+.rig{position:absolute;inset:0;filter:drop-shadow(0 26px 34px #000d)}
+.rig img{position:absolute;inset:0;width:100%;height:100%;will-change:transform;opacity:0}
+.shine{position:absolute;inset:0;z-index:2;pointer-events:none;-webkit-mask:url(assets/emblema.webp) center/100% 100% no-repeat;mask:url(assets/emblema.webp) center/100% 100% no-repeat;background:linear-gradient(105deg,transparent 35%,#fff9 48%,#ffe7a8cc 50%,transparent 62%) -160% 0/250% 100% no-repeat;opacity:0}
+.shine.go{animation:shine 1s ease-in-out forwards}
+@keyframes shine{0%{opacity:1;background-position:-160% 0}100%{opacity:1;background-position:160% 0}}
+.idle .rig{animation:idle .12s linear infinite}
+.rev .rig{animation:revs .05s linear infinite}
+.rev .rig img{transform:scale(1.03)}
+@keyframes idle{0%,100%{transform:translate(0,0)}25%{transform:translate(.6px,-.7px)}50%{transform:translate(-.5px,.5px)}75%{transform:translate(.4px,.6px)}}
+@keyframes revs{0%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(2px,-2px) rotate(-.4deg)}50%{transform:translate(-2px,1.5px) rotate(.3deg)}75%{transform:translate(1.5px,2px)}}
+.hint{display:flex;gap:14px;justify-content:center;margin-top:18px;font:italic 500 14px/1 Barlow;color:var(--mut)}
+.hint button{all:unset;cursor:pointer;color:var(--cop);text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+.hint button:focus-visible{outline:2px solid var(--gold)}
+.hc h1{font-size:clamp(44px,8.5vw,84px);color:var(--gold)}
+.hc h1 span{display:block;color:var(--ink)}
+.hc p{color:var(--mut);font-size:18px;max-width:30em;margin:14px auto 26px}
+@media(min-width:880px){.hc p{margin-left:0}}
+.cta{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;background:var(--gold);color:#1a1205;font:italic 800 20px/1 var(--cond);text-transform:uppercase;text-decoration:none;box-shadow:0 10px 30px #f0b42933;transition:transform .2s,box-shadow .2s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 14px 36px #f0b42955}
+.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+<header class="hero" id="topo">
+  <canvas id="embers"></canvas>
+  <div class="wrap hg">
+    <div class="eng-wrap">
+      <div class="eng" id="eng" role="button" tabindex="0" aria-label="Acelerar o motor">
+        <div class="rig">
+          <img data-p="chev" src="assets/p-chev.webp" alt="" width="1000" height="1358">
+          <img data-p="left" src="assets/p-left.webp" alt="" width="1000" height="1358">
+          <img data-p="right" src="assets/p-right.webp" alt="" width="1000" height="1358">
+          <img data-p="top" src="assets/p-top.webp" alt="" width="1000" height="1358">
+          <img data-p="logo" src="assets/p-logo.webp" alt="Emblema Gasoline Burger" width="1000" height="1358">
+        </div>
+        <div class="shine" id="shine"></div>
+        <canvas id="fx"></canvas>
+      </div>
+      <div class="hint"><span>Toque no emblema para acelerar</span><button type="button" id="again">Montar de novo</button></div>
+    </div>
+    <div class="hc">
+      <h1 class="up">Abasteça-se<span>de sabor</span></h1>
+      <p class="up">Viaje sem sair do lugar. Hambúrgueres artesanais com o ronco dos clássicos americanos.</p>
+      <a class="cta up" href="#burgers">Ver cardápio</a>
+    </div>
+  </div>
+</header>
+
+<style>
+nav.tabs{position:sticky;top:0;z-index:30;background:#0f0d0cee;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:10px;padding-bottom:10px}
+nav.tabs a{flex:none;display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border-radius:999px;color:var(--mut);text-decoration:none;font:italic 700 18px/1 var(--cond);text-transform:uppercase;border:1px solid var(--line);transition:background .25s,color .25s,border-color .25s}
+nav.tabs a.on{background:var(--gold);border-color:var(--gold);color:#1a1205}
+nav.tabs a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+</style>
+<nav class="tabs" aria-label="Categorias"><div class="wrap">
+  <a href="#burgers">Burgers</a><a href="#porcoes">Porções</a><a href="#bebidas">Bebidas</a><a href="#sobremesas">Sobremesas</a>
+</div></nav>
+
+<style>
+section.cat{padding:44px 0 8px}
+.head{position:relative;height:clamp(170px,30vw,260px);border-radius:20px;overflow:hidden;margin-bottom:22px;background:var(--s1)}
+.head img{width:100%;height:100%;object-fit:cover;transform:scale(1.08) translateY(var(--p,0px))}
+.head::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0f0d0cf2 0,#0f0d0c99 40%,#0f0d0c10 80%),linear-gradient(0deg,#0f0d0c88,transparent 50%)}
+.head div{position:absolute;z-index:1;left:clamp(18px,4vw,36px);bottom:clamp(18px,3.5vw,30px)}
+.head h2{font-size:clamp(44px,8vw,72px);color:var(--gold)}
+.head p{margin:6px 0 0;color:var(--ink);font-size:16px;opacity:.9}
+.list{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:880px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.it{display:grid;grid-template-columns:clamp(78px,22vw,96px) minmax(0,1fr) auto;gap:2px 14px;align-items:start;padding:12px;background:var(--s1);border:1px solid var(--line);border-radius:18px;transition:border-color .3s,transform .3s,background .3s}
+.it:hover{border-color:#f0b42955;background:var(--s2)}
+.it img{grid-row:span 2;width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.it h3{font-size:22px;color:var(--ink);padding-top:2px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px}
+.it p{grid-column:2/4;margin:0;color:var(--mut);font-size:14.5px;line-height:1.45}
+.pr{flex:none;font:italic 800 22px/1 var(--cond);color:var(--gold);white-space:nowrap;padding-top:4px}
+.pr small{font-size:.62em;margin-right:3px;color:var(--cop)}
+.tag{font:600 12px/1 Barlow;font-style:normal;text-transform:none;color:var(--cop);border:1px solid #c8925a66;padding:4px 8px;border-radius:999px}
+.tag.v{color:#7fcf8a;border-color:#7fcf8a66}
+.extra{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.extra div{flex:1 1 260px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-radius:14px;background:linear-gradient(90deg,#f0b4291a,transparent);border:1px solid #f0b42940}
+.extra b{font:italic 700 17px/1.1 var(--cond);text-transform:uppercase;color:var(--gold);display:block}
+.extra span{color:var(--mut);font-size:14.5px}
+</style>
+<main>
+<section class="cat" id="burgers"><div class="wrap">
+  <div class="head up"><img src="assets/ban-burgers.webp" alt="" loading="lazy"><div><h2>Burgers</h2><p>Artesanais, 180g, pão tostado na manteiga</p></div></div>
+  <div class="list" data-list="B"></div>
+  <div class="extra up">
+    <div><span><b>Acompanhamento</b>Porção pequena de fritas ou onion rings</span><span class="pr"><small>R$</small>5,00</span></div>
+    <div><span><b>Adicional</b>Burger duplo</span><span class="pr"><small>R$</small>10,50</span></div>
+  </div>
+</div></section>
+
+<section class="cat" id="porcoes"><div class="wrap">
+  <div class="head up"><img src="assets/ban-porcoes.webp" alt="" loading="lazy"><div><h2>Porções</h2><p>Para dividir na garagem</p></div></div>
+  <div class="list" data-list="P"></div>
+</div></section>
+
+<style>
+.boxes{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.boxes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.box{background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:20px 20px 10px}
+.box h3{font-size:26px;color:var(--gold);margin-bottom:6px}
+.box .sub{color:var(--mut);font-size:14px;margin:-2px 0 6px}
+.row{display:flex;align-items:baseline;gap:8px;padding:9px 0;border-bottom:1px solid #ffffff0d}
+.row:last-child{border:0}
+.row span{font-weight:500;line-height:1.25}
+.row>span:first-child small{display:block;color:var(--mut);font-weight:400;font-size:14px;margin-top:2px}
+.row i{flex:1;border-bottom:1px dotted #ffffff30;transform:translateY(-4px);min-width:16px}
+.row .pr{font-size:19px;padding:0}
+</style>
+<section class="cat" id="bebidas"><div class="wrap">
+  <div class="head up"><img src="assets/ban-bebidas.webp" alt="" loading="lazy"><div><h2>Bebidas</h2><p>Gelada como deve ser</p></div></div>
+  <div class="boxes">
+    <div class="box up" style="grid-row:span 2"><h3>Refrigerantes e águas</h3><div data-rows="refri"></div></div>
+    <div class="box up"><h3>Cervejas</h3><div data-rows="cerveja"></div></div>
+    <div class="box up"><h3>Sucos</h3><p class="sub">Laranja, morango, abacaxi ou limonada</p><div data-rows="suco"></div></div>
+    <div class="box up"><h3>Drinks</h3><p class="sub">Caipirinha de limão, morango, maracujá ou abacaxi · 200 ml</p><div data-rows="drink"></div></div>
+  </div>
+</div></section>
+
+<section class="cat" id="sobremesas"><div class="wrap">
+  <div class="head up"><img src="assets/ban-sobremesas.webp" alt="" loading="lazy"><div><h2>Sobremesas</h2><p>A volta da vitória</p></div></div>
+  <div class="box up"><div data-rows="doce"></div></div>
+</div></section>
+</main>
+
+<style>
+footer{margin-top:64px;padding:56px 0 64px;text-align:center;border-top:1px solid var(--line);background:radial-gradient(60% 100% at 50% 100%,#3a1d0c55,transparent)}
+footer img{width:170px;margin:0 auto 14px}
+footer p{color:var(--mut);margin:6px auto;max-width:34em}
+footer a{display:inline-block;margin-top:10px;color:var(--gold);font:italic 700 18px/1 var(--cond);text-transform:uppercase;text-decoration:none;padding:10px}
+</style>
+<footer>
+  <img src="assets/logo.webp" alt="Gasoline Burger" width="530" height="410" loading="lazy">
+  <p>Nascemos do encontro de duas paixões: marcas &amp; motores e a arte gourmet do hambúrguer.</p>
+  <a href="#topo">Voltar à largada ↑</a>
+</footer>
+
+<script>
+{
+const B=[
+['Miami','Pão oriental tostado na manteiga, maionese da casa, tomate grelhado com orégano, burger bovino 180g, queijo mussarela, camarão gratinado e molho verde.','31,00','miami'],
+['Las Vegas','Pão americano tostado na manteiga, maionese especial, alface, tomate, burger bovino 180g, queijo cheddar, picles e bacon.','28,50','las-vegas'],
+['Daytona','Pão italiano tostado na manteiga, maionese especial, alface, geleia de abacaxi artesanal, burger bovino 180g, queijo cheddar, abacaxi caramelizado e bacon.','29,50','daytona'],
+['Phoenix','Pão brioche tostado na manteiga, maionese especial, coleslaw (repolho roxo, repolho verde e cenoura), burger de pernil suíno 180g e molho barbecue.','25,50','phoenix','Suíno'],
+['Salt Lake City','Pão americano tostado na manteiga, maionese especial, alface, burger bovino 180g recheado com queijo cremoso, cebola dourada ao molho de nata e mostarda, bacon.','29,50','salt-lake-city'],
+['Charlotte','Pão italiano tostado na manteiga, maionese com pimenta, alface, couve-flor refogada, burger bovino 180g, molho chipotle, queijo brie e bacon.','29,50','charlotte'],
+['Indianapolis','Pão oriental tostado na manteiga, queijo cremoso, alface, tomate, burger bovino 180g, geleia de pimenta, maionese especial e bacon.','29,00','indianapolis'],
+['Atlanta','Pão brioche tostado na manteiga, maionese especial, burger bovino 180g, queijo mussarela, cebola caramelizada, picles e bacon.','27,00','atlanta'],
+['Talladega','Pão americano tostado na manteiga, maionese especial, rúcula, tomate seco, burger bovino 180g, queijo prato, anéis de cebola roxa e bacon.','29,50','talladega'],
+['Detroit Monster','Pão italiano tostado na manteiga, maionese especial, dois burgers bovinos 180g, cheddar em dobro e bacon.','33,00','detroit-monster'],
+['Detroit Junior','Pão italiano tostado na manteiga, maionese especial, burger bovino 180g, queijo cheddar e bacon.','23,50','detroit-junior'],
+['Gasoline','Pão brioche tostado na manteiga, maionese especial, molho Gasoline, burger bovino 180g, queijo gorgonzola, ovo, alface e bacon.','29,50','gasoline'],
+['Kansas','Pão italiano, molho Gasoline, burger de proteína de soja, alface, tomate, picles e cenoura em tiras.','25,50','kansas','Vegano'],
+['Darlington','Envolto em alface americana: dois burgers bovinos 180g, mussarela em dobro, tomate, cenoura em tiras e geleia de pimenta.','31,50','darlington','Sem pão'],
+['Dover','Pão brioche tostado na manteiga, maionese especial, alface, burger de frango empanado caseiro, mussarela, tomate cereja e molho barbecue.','25,50','dover','Frango']
+];
+const P=[
+['Batata palito','400g de batata frita, corte tradicional.','22,50','batata-palito'],
+['Batata canoa rústica','400g de batata com casca em formato de canoa, com temperos caseiros.','22,00','batata-canoa'],
+['Onion rings','400g de anéis de cebola empanados e fritos.','22,50','onion-rings'],
+['Noissetes','400g de bolinhas de batata, crocantes por fora e cremosas por dentro.','20,00','noissetes'],
+['Batata doce frita','400g de batata-doce em palito, sequinha, ótima com molhos artesanais.','27,50','batata-doce'],
+['Batata frisé','400g de batata ondulada, macia por dentro e crocante por fora.','22,00','batata-frise'],
+['Palitos de mussarela','400g de palitos de mussarela empanados, crocantes e cremosos.','31,00','palitos-mussarela'],
+['Bolinho de bacalhau','Porção com 8 bolinhos empanados e fritos.','33,00','bolinho-bacalhau'],
+['Filé de tilápia','350g de filé em tiras, empanado e frito.','31,00','file-tilapia']
+];
+const R={
+refri:[['Coca-Cola lata','5,00'],['Coca-Cola sem açúcar lata','5,00'],['Fanta laranja lata','5,00'],['Fanta uva lata','5,00'],['Fanta guaraná lata','5,00'],['Sprite lata','5,00'],['Schweppes citrus lata','5,00'],['Schweppes tônica lata','5,00'],['Coca-Cola KS','3,50'],['Fanta laranja KS','3,50'],['Kuat KS','3,50'],['Sprite KS','3,50'],['Coca-Cola 500 ml','6,00'],['Fanta laranja 500 ml','6,00'],['Aquarius Fresh 510 ml','6,50'],['Água com gás 500 ml','4,50'],['Água sem gás 500 ml','3,50'],['Coca-Cola 1,5 L','8,50']],
+cerveja:[['Kessbier Pilsen copo 300 ml','7,00'],['Heineken 600 ml','12,00'],['Budweiser 600 ml','12,00'],['Skol 600 ml','9,00'],['Antarctica 600 ml','9,00'],['Antarctica Original 600 ml','11,50'],['Heineken long neck','8,00'],['Budweiser long neck','7,00'],['Corona Extra long neck','8,00'],['Stella Artois long neck','7,00'],['Brahma Malzbier long neck','7,00'],['Brahma Zero Álcool long neck','7,00']],
+suco:[['Copo 300 ml','6,00'],['Jarra 1 litro','18,00']],
+drink:[['Caipirinha com cachaça','11,00'],['Caipirinha com vodka','13,00']],
+doce:[['Petit gâteau','15,00','Bolinho de chocolate com recheio cremoso, sorvete de creme e morango em calda.'],['Açaí 300 ml','15,00','Com leite condensado, leite Ninho e morango.']]
+};
+const pr=v=>'<span class="pr"><small>R$</small>'+v+'</span>';
+const item=([n,d,v,img,t])=>'<article class="it up"><img src="assets/t/'+img+'.jpg" alt="'+n+'" width="240" height="240" loading="lazy"><h3>'+n+(t?'<span class="tag'+(t==='Vegano'?' v':'')+'">'+t+'</span>':'')+'</h3>'+pr(v)+'<p>'+d+'</p></article>';
+document.querySelector('[data-list=B]').innerHTML=B.map(item).join('');
+document.querySelector('[data-list=P]').innerHTML=P.map(item).join('');
+for(const el of document.querySelectorAll('[data-rows]'))el.innerHTML=R[el.dataset.rows].map(([n,v,s])=>'<div class="row"><span>'+n+(s?'<small>'+s+'</small>':'')+'</span><i></i>'+pr(v)+'</div>').join('');
+
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('main .up, footer .up').forEach((el,i)=>{el.style.transitionDelay=(i%2)*80+'ms';io.observe(el)});
+
+const tabs=[...document.querySelectorAll('nav.tabs a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;tabs.forEach(a=>{const on=a.hash==='#'+e.target.id;a.classList.toggle('on',on);if(on){const w=a.parentElement;w.scrollTo({left:a.offsetLeft-(w.clientWidth-a.offsetWidth)/2,behavior:'smooth'})}})}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('section.cat').forEach(s=>so.observe(s));
+
+const heads=[...document.querySelectorAll('.head')];
+const par=()=>{if(still)return;for(const h of heads){const r=h.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)h.firstElementChild.style.setProperty('--p',(-(r.top+r.height/2-innerHeight/2)*.08)+'px')}};
+addEventListener('scroll',par,{passive:true});par();
+
+/* brasas do fundo */
+const ec=document.getElementById('embers'),ex=ec.getContext('2d');let EW,EH,em=[],heroOn=true;
+const es=()=>{EW=ec.width=ec.clientWidth;EH=ec.height=ec.clientHeight};es();addEventListener('resize',es);
+const mkE=()=>({x:Math.random()*EW,y:EH+8,vx:(Math.random()-.5)*.4,vy:-(.5+Math.random()*1.4),l:0,m:160+Math.random()*200,r:.6+Math.random()*1.5});
+for(let i=0;i<46;i++){const p=mkE();p.y=Math.random()*EH;em.push(p)}
+new IntersectionObserver(e=>heroOn=e[0].isIntersecting).observe(ec);
+
+/* motor: montagem, faíscas, fumaça */
+const eng=document.getElementById('eng'),fx=document.getElementById('fx'),cx=fx.getContext('2d'),shine=document.getElementById('shine');
+const parts={};eng.querySelectorAll('[data-p]').forEach(i=>parts[i.dataset.p]=i);
+let FW,FH,smoke=[],sparks=[],rev=0,running=false,idle=0;
+const fs=()=>{FW=fx.width=Math.round(fx.clientWidth);FH=fx.height=Math.round(fx.clientHeight)};fs();addEventListener('resize',fs);
+const at=(fxp,fyp)=>{const a=fx.getBoundingClientRect(),b=eng.getBoundingClientRect();return[(b.left-a.left)+fxp*b.width,(b.top-a.top)+fyp*b.height]};
+const sprite=(c0,c1)=>{const s=document.createElement('canvas');s.width=s.height=64;const g=s.getContext('2d'),gr=g.createRadialGradient(32,32,0,32,32,32);gr.addColorStop(0,c0);gr.addColorStop(.5,c1);gr.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=gr;g.fillRect(0,0,64,64);return s};
+const sL=sprite('rgba(205,200,192,.5)','rgba(150,145,140,.22)'),sD=sprite('rgba(70,64,58,.7)','rgba(45,41,38,.32)');
+const pipes=[[.075,.025,-1],[.925,.03,1]];
+const puff=k=>{for(const[px,py,d]of pipes){const[x,y]=at(px,py);smoke.push({x,y,vx:d*(.4+Math.random()*.7)*(1+k*2.2),vy:-(.8+Math.random()*.8)*(1+k*1.6),r:5+Math.random()*5+k*7,g:.3+Math.random()*.3+k*.45,l:0,m:70+Math.random()*50,dk:k>0&&Math.random()<.55});
+  if(k&&Math.random()<.25)sparks.push({x,y,vx:d*(1+Math.random()*2),vy:-(1+Math.random()*2),l:0,m:14,fl:1})}};
+const burst=(px,py,n=22)=>{const[x,y]=at(px,py);for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,s=2+Math.random()*5;sparks.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-2,l:0,m:22+Math.random()*20})}};
+const revUp=()=>{if(still||!running||rev>0)return;eng.classList.remove('idle');eng.classList.add('rev');rev=66;setTimeout(()=>{eng.classList.remove('rev');eng.classList.add('idle')},1100)};
+const plan=[ /* peça, de onde vem, quando entra, ponto das faíscas */
+ ['chev','translate(0,70%) scaleX(.25)',0,[.5,.95]],
+ ['left','translate(-115%,6%) rotate(-28deg)',380,[.24,.55]],
+ ['right','translate(115%,6%) rotate(28deg)',620,[.76,.55]],
+ ['top','translate(0,-120%) rotate(-8deg)',950,[.5,.33]],
+ ['logo','scale(2.3)',1320,[.5,.68]]];
+const build=()=>{running=false;eng.classList.remove('idle','rev');smoke=[];
+  if(still){Object.values(parts).forEach(i=>i.style.opacity=1);running=true;return}
+  for(const[p,from,t,pt]of plan){const el=parts[p];el.getAnimations().forEach(a=>a.cancel());
+    const an=el.animate([{transform:from,opacity:0,filter:'blur(6px) brightness(1.6)'},{opacity:1,offset:.35},{transform:'none',opacity:1,filter:'blur(0) brightness(1)'}],{duration:p==='logo'?520:640,delay:t,easing:'cubic-bezier(.25,1.5,.45,1)',fill:'both'});
+    an.finished.then(()=>{burst(pt[0],pt[1],p==='logo'?30:20);eng.animate([{transform:'translate(0,0)'},{transform:'translate(3px,-3px)'},{transform:'translate(-2px,2px)'},{transform:'none'}],{duration:180})}).catch(()=>{})}
+  setTimeout(()=>{shine.classList.remove('go');void shine.offsetWidth;shine.classList.add('go')},1950);
+  setTimeout(()=>{running=true;eng.classList.add('idle');revUp();setTimeout(revUp,1300)},2700)};
+eng.addEventListener('click',revUp);eng.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();revUp()}});
+document.getElementById('again').onclick=build;
+setInterval(()=>{if(heroOn&&!document.hidden)revUp()},5200);
+
+let tk=0;const loop=()=>{requestAnimationFrame(loop);if(still||!heroOn)return;tk++;
+  ex.clearRect(0,0,EW,EH);ex.globalCompositeOperation='lighter';
+  for(const p of em){p.x+=p.vx+Math.sin((p.l+p.x)*.03)*.3;p.y+=p.vy;p.l++;const a=1-p.l/p.m;if(a<=0||p.y<-8){Object.assign(p,mkE());continue}
+    ex.fillStyle='rgba(255,'+(110+(a*100|0))+',40,'+a*.8+')';ex.beginPath();ex.arc(p.x,p.y,p.r,0,7);ex.fill()}
+  cx.clearRect(0,0,FW,FH);
+  if(running){const k=rev>0?1:0;if(rev>0)rev--;if(k?tk%2===0:tk%8===0)puff(k)}
+  for(let i=smoke.length-1;i>=0;i--){const p=smoke[i];p.l++;p.x+=p.vx+Math.sin((p.l+i)*.07)*.3;p.y+=p.vy;p.vx*=.985;p.vy=p.vy*.985-.015;p.r+=p.g;const a=1-p.l/p.m;
+    if(a<=0){smoke.splice(i,1);continue}cx.globalAlpha=a*.8;cx.drawImage(p.dk?sD:sL,p.x-p.r,p.y-p.r,p.r*2,p.r*2)}
+  cx.globalAlpha=1;cx.globalCompositeOperation='lighter';
+  for(let i=sparks.length-1;i>=0;i--){const s=sparks[i];s.l++;const a=1-s.l/s.m;if(a<=0){sparks.splice(i,1);continue}
+    if(s.fl){cx.fillStyle='rgba(255,140,40,'+a*.8+')';cx.beginPath();cx.arc(s.x,s.y,6*a+2,0,7);cx.fill();s.x+=s.vx;s.y+=s.vy;continue}
+    cx.strokeStyle='rgba(255,'+(170+(a*80|0))+',90,'+a+')';cx.lineWidth=1.6;cx.beginPath();cx.moveTo(s.x,s.y);s.x+=s.vx;s.y+=s.vy;s.vy+=.25;s.vx*=.97;cx.lineTo(s.x,s.y);cx.stroke()}
+  cx.globalCompositeOperation='source-over'};
+loop();
+
+document.querySelectorAll('.hc .up').forEach((el,i)=>setTimeout(()=>el.classList.add('in'),still?0:1700+i*150));
+build();
+}
+</script>
+</body>
+</html>
